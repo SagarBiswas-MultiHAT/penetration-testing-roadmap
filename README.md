@@ -8,10 +8,11 @@
 [![License](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 [![Free Labs](https://img.shields.io/badge/Free%20Labs-500%2B%20Rooms-purple?style=flat-square)](resources/tryhackme-rooms.md)
+[![Sponsor SagarBiswas-MultiHAT on Polar.sh](https://img.shields.io/badge/Sponsor-Polar.sh-0062FF?style=flat-square&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
 
 **A structured, comprehensive 60-week curriculum to master penetration testing, web security, network hacking, and ethical hacking from scratch.**
 
-[🌐 Support The Open Source Ecosystem](#Support-the-Open-Source-Ecosystem) • [🥽 500+ Free Labs](resources/tryhackme-rooms.md) • [🛠️ Tools Directory](resources/tools-directory.md) • [🤝 Contribute](CONTRIBUTING.md)
+[🌐 Support The Open Source Ecosystem](#Support-the-Open-Source-Ecosystem) • [💖 Support MultiHAT Open-Source](#support-multihat-open-source) • [🥽 500+ Free Labs](resources/tryhackme-rooms.md) • [🛠️ Tools Directory](resources/tools-directory.md) • [🤝 Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -176,6 +177,16 @@ If you find this roadmap or our companion resources helpful, please consider sta
 
 👉 **[Access Research Notebooks & Field Manuals](https://sagarbiswas-multihat.github.io/notebooks/)**
 
+
+---
+
+## 💖 Support MultiHAT Open-Source
+
+If you find this project useful in your workflow, development, or security research, consider supporting **SagarBiswas-MultiHAT** in its ongoing maintenance and future updates (supports both One-Time and Monthly backing):
+
+[![Support on Polar.sh](https://img.shields.io/badge/Support%20on-Polar.sh-0062FF?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://buy.polar.sh/polar_cl_I7DT5UQNUs1Qjb4VrFYOiRA2nkb3RVVUJCnjr3o5SGK)
+[![Portfolio](https://img.shields.io/badge/Portfolio-sagarbiswas.multihat.dev-2563EB?style=for-the-badge&logo=todoist&logoColor=white)](https://sagarbiswas.multihat.dev/)
+[![Agency](https://img.shields.io/badge/Agency-multihat.dev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://multihat.dev)
 
 ---
 
