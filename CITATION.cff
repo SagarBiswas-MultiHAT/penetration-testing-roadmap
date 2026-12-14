@@ -1,20 +1,29 @@
 cff-version: 1.2.0
-title: "Penetration Testing Roadmap"
+title: "Penetration Testing Roadmap (2027 Edition)"
 message: "If this roadmap helps your work, please cite the canonical repository and preserve the CC BY-SA 4.0 license."
 type: software
 authors:
   - family-names: Biswas
     given-names: Sagar
+    alias: SagarBiswas-MultiHAT
+    website: "https://sagarbiswas.multihat.dev/"
 repository-code: "https://github.com/SagarBiswas-MultiHAT/penetration-testing-roadmap"
 url: "https://github.com/SagarBiswas-MultiHAT/penetration-testing-roadmap"
-license: "CC-BY-SA-4.0"
-version: "2026.1"
-date-released: 2026-10-29
+license: CC-BY-SA-4.0
+version: "2027.1"
+date-released: 2026-12-14
+abstract: "A unified, gatekeeper-driven Zero-to-Elite 2027 penetration testing curriculum covering Year 1 Core Phases 0-6 (Gates G0-G6, ~1,150h), Year 2+ Elite Specializations (Tracks A-E, Capstones MA-ME), tiered isolated home labs, weekly pacing schedules, 472 verified free TryHackMe practice rooms, and live-verified 2027 offensive and Blue-Team resources."
 keywords:
   - cybersecurity
   - ethical hacking
   - penetration testing
-  - web application security
-  - network security
+  - red teaming
+  - application security
+  - active directory
+  - cloud security
+  - ai security
+  - vulnerability research
+  - mobile security
+  - reverse engineering
+  - mitre attack
   - security education
-  - TryHackMe
