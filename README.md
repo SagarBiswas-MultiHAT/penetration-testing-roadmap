@@ -41,7 +41,7 @@
 
 ## Day-1 Start Here
 
-Earlier versions of cybersecurity roadmaps often stall beginners with fragmented playlists, premature exploitation labs before basic scripting, or enterprise lab assumptions that exclude modest laptops. This 2027 edition replaces competing outlines with a **single linear core track (Phases 0-6)** followed by **Year 2+ Elite Specializations (Tracks A-E)**.
+Earlier versions [![v2.0.0](https://img.shields.io/badge/v2.0.0-blue)](https://github.com/SagarBiswas-MultiHAT/penetration-testing-roadmap/releases/tag/v2.0.0) of cybersecurity roadmaps often stall beginners with fragmented playlists, premature exploitation labs before basic scripting, or enterprise lab assumptions that exclude modest laptops. This 2027 edition replaces competing outlines with a **single linear core track (Phases 0-6)** followed by **Year 2+ Elite Specializations (Tracks A-E)**.
 
 Follow these four steps in exact order:
 
